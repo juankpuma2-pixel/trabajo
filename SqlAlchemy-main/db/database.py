@@ -3,7 +3,7 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 from fastapi import Depends
 
-DATABASE_URL = "postgresql://postgres:Franco14008@localhost:5432/ecommerce_db"
+DATABASE_URL = "postgresql://postgres:family12.@localhost:5432/ecommerce_db"
 
 engine = create_engine(DATABASE_URL)
 SessionmLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
